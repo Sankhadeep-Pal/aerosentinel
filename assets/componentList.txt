@@ -1,0 +1,28 @@
+Component Name
+Arduino R3
+ESP8266
+Push Buttons
+MQ-135 Gas Sensor Module
+MQ-2 Gas Sensor Module
+dht11 sensor module
+Female barrel jack port
+BMP280 Sensor Module (I2C)
+12V DC Air Pump
+Silicone Aquarium Tubing (4–6 mm ID)
+Plastic T-Splitter / Y-Connector
+5V DC Main Power Supply (5V / 2A–3A Adapter)
+AMS1117-3.3V Voltage Regulator Module
+100µF & 10µF Electrolytic Capacitors
+2-Channel 5V Relay Module (Opto-isolated)
+12V DC Normally Closed (NC) Solenoid Gas Valve
+12V / 5V DC Exhaust / Ventilation Fan
+DPDT (Double Pole Double Throw) Switch
+Optocoupler (PC817 or similar)
+0.96-inch I2C OLED Display (SSD1306)
+1N4007 / 1N4148 Flyback Diodes
+Logic Level Shifter (4-Channel Bi-directional 5V to 3.3V)
+Hot Glue Gun stick
+Breadboard
+Copper Wire
+12 V power supply
+L7805 convertor & Tip 122 MOSFET

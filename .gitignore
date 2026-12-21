@@ -2,19 +2,27 @@
 node_modules/
 **/node_modules/
 
+# Secrets
+**/secrets.h
+*.secret.h
+*.key
+*.p12
+*.pfx
+*.pem
+
 # Environment variables and secrets
 .env
 .env.*
 **/.env
 **/.env.*
 
-# Build files
+# Build & IDE artifacts
 dist/
 build/
-
-# System files
+.pio/
+*.bin
+*.elf
+*.hex
+*.map
+.vscode/
 .DS_Store
-
-# Private keys
-*.pem
-*.key
