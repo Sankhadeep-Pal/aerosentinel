@@ -21,7 +21,7 @@ Toxic and explosive gas leaks escalate from minor anomalies to lethal concentrat
 
 ## 💡 Project Idea & The Solution
 
-**AeroSentinel** is a fully autonomous, offline-first, multi-zone sentinel that actively aspirates air, predicts hazard trajectories mathematically at the edge, and physically isolates the threat.
+**AeroSentinel** is a fully autonomous, offline-first, multi-zone sentinel that actively aspirates air, predicts hazard trajectories mathematically at the edge, and physically isolates the threat, made by Team AeroForge.
 
 By executing a distributed, multi-microcontroller architecture utilizing multi-hardware sensor fusion, it brings industrial safety mechanics to vulnerable households and small factories. Rather than attempting universal gas detection, AeroSentinel is strictly engineered to neutralize the most statistically probable threats: **volatile reactive hydrocarbons and combustible fire hazards** (LPG, methane, ammonia, carbon monoxide, and solvent fumes).
 
